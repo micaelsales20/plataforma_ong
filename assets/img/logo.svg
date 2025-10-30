@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120">
+<rect width="100%" height="100%" fill="none"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="10" y="70" font-size="46" fill="#b83280" font-weight="bold">rede</text>
+  <text x="140" y="70" font-size="46" fill="#2a7a2a" font-weight="bold">do</text>
+  <text x="200" y="70" font-size="46" fill="#2a7a2a" font-weight="bold">bem</text>
+  <circle cx="330" cy="40" r="26" fill="#b83280"/>
+  <path d="M320 30 q10 -18 20 0 q-10 18 -20 0" fill="#fff"/>
+</g>
+</svg>
